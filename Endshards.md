@@ -1,10 +1,10 @@
-# About Endshards
+# Intro
 Welcome to the Endshards wiki!
 
 Endshards adds three new tiers of gear to the game, and also heavily modifies Netherite.
 
-## Getting Started
-### Ores
+# Getting Started
+## Ores
 + Warped Ore now generates randomly in the End, specifically the outer islands
     + Fairly rare, but with so much exposed End Stone, it won't be too hard to find
     + Drops an End Shard when broken with a Diamond Pickaxe or better... somewhere in a 16x16x16 area around the player 😃
@@ -13,7 +13,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
     + Incredibly rare and blends in with the regular Sculk. Good luck!
     + Drops a Soul Fragment when broken with a Netherite Hoe or better
 
-### Raw Items
+## Raw Items
 + End Shard
     + Dropped by breaking Warped Ore (see above)
     + Used in making Ender Ingots
@@ -36,7 +36,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
     + Dropped by Terror Guardian in Nightmare Realm
     + Used in making Infusion Core (Essence of Terror)
 
-### Ingots
+## Ingots
 + Ender Ingots
     + Crafted shapeless with 4 End Shards and 4 Popped Chorus Fruit
 + Sculk Crystals
@@ -44,7 +44,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
 + Nightmare Ingot
     + Crafted shapeless with 4 Nightmare Fuel and 4 Essence of Fear
 
-### Infusion Cores
+## Infusion Cores
 + Infusion Core
     + Mediums that hold the power of great entities
     + Can be used to infuse ingots/crystals with power, giving them a glow
@@ -63,7 +63,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
     + Crafted shapeless with Terror Eyes
     + Craft shapeless with 8 (or fewer) Nightmare Ingots to infuse them
 
-### Ender/Netherite/Sculk Gear
+## Ender/Netherite/Sculk Gear
 + Upgrade Diamond Gear with respective ingot/crystal (infused) in Smithing Table
 + All gear has the same stats as vanilla Netherite, plus some special abilities
 + Ender
@@ -80,7 +80,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
         + Also allows collection of Soul Fragments and Phantom Soul Fragments
     + Tools TBD
 
-### Nightmare Realm
+## Nightmare Realm
 + A new dimension full of stronger, scarier vanilla mobs + some new ones TBD
 + Accessed by placing a Phantom Soul Fragment under your pillow, then sleeping
     + This can be done by right clicking the bed (yes, you can grief people's beds 😃)
@@ -93,7 +93,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
 + When it turns day in the Overworld, you "wake up" from the Nightmare Realm. It is morning in the Overworld.
     + It may be useful to bring a clock
 
-### Terror Guardian
+## Terror Guardian
 + A new boss found in the Nightmare Realm. Info TBD
 + Killing him will wake you up from the Nightmare Realm and drop two Terror Eyes and a TBD Item
     + Terror Eyes can be used to make Infusion Core (Essence of Terror)
@@ -101,6 +101,6 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
         + It's a lot less scary in the day
         + You can now bring items from the Nightmare Realm to the Overworld
 
-### Nightmare Gear
+## Nightmare Gear
 + Combine Ender/Netherite/Sculk Gear with Nightmare Ingot (infused) in Nightmare Smithing Table
 + TBD
