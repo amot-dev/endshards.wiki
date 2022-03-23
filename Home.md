@@ -1,7 +1,7 @@
 # Intro
 Welcome to the Endshards wiki!
 
-Endshards adds three new tiers of gear to the game, and also heavily modifies Netherite.
+Endshards adds three new sets of gear to the game, and also heavily modifies Netherite.
 
 # Getting Started 
 ## Ores
