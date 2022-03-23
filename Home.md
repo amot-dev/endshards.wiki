@@ -3,11 +3,12 @@ Welcome to the Endshards wiki!
 
 Endshards adds three new tiers of gear to the game, and also heavily modifies Netherite.
 
-# Getting Started
+# Getting Started 
 ## Ores
-+ Warped Ore now generates randomly in the End, specifically the outer islands
-    + Fairly rare, but with so much exposed End Stone, it won't be too hard to find
++ Strange Crystals now generate randomly in the End, specifically under the outer islands
+    + Rare-ish, usually 2-3 per island. They're a pain to get though...
     + Drops an End Shard when broken with a Diamond Pickaxe or better... somewhere in a 16x16x16 area around the player 😃
+        + It will land on a block, similar to when a player eats chorus fruit
 + Ancient Debris now requires at least an Ender Pickaxe to mine
 + Soul-Infused Sculk now generates randomly in the Deep Dark
     + Incredibly rare and blends in with the regular Sculk. Good luck!
@@ -15,7 +16,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
 
 ## Raw Items
 + End Shard
-    + Dropped by breaking Warped Ore (see above)
+    + Dropped by breaking Strange Crystals (see above)
     + Used in making Ender Ingots
 + Soul Fragment
     + Dropped by breaking Soul-Infused Sculk (see above)
@@ -67,18 +68,20 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
 + Upgrade Diamond Gear with respective ingot/crystal (infused) in Smithing Table
 + All gear has the same stats as vanilla Netherite, plus some special abilities
 + Ender
-    + Armor negates all fall damage on a cooldown TBD
-    + Sword TBD
+    + Armor negates all fall damage on a 30 second cooldown
+    + Sword teleports the selected mob to the void on a 60 second cooldown
+        + This will only apply to regular mobs. No cheesing the Warden with this
     + Tools warp items mined directly to inventory
 + Netherite
-    + Armor provides temporary Fire Resistance on a cooldown TBD
-    + Sword TBD
+    + Armor provides Resistance for 10 seconds upon taking damage on a 60 second cooldown
+    + Sword lights all mobs in a 10 block radius on fire
+        + Great for collecting food
     + Tools autosmelt mined items
 + Sculk
-    + Armor provides temporary Resistance on a cooldown TBD
+    + Armor provides permanent night vision
     + Sword makes mobs fight for you temporarily
         + Also allows collection of Soul Fragments and Phantom Soul Fragments
-    + Tools TBD
+    + Tools give a small amount of xp while mining non-ore blocks
 
 ## Nightmare Realm
 + A new dimension full of stronger, scarier vanilla mobs + some new ones TBD
