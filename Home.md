@@ -74,7 +74,7 @@ Endshards adds three new tiers of gear to the game, and also heavily modifies Ne
     + Tools warp items mined directly to inventory
 + Netherite
     + Armor provides Resistance for 10 seconds upon taking damage on a 60 second cooldown
-    + Sword lights all mobs in a 10 block radius on fire
+    + Sword lights all mobs in a 10 block radius on fire on a 30 second cooldown
         + Great for collecting food
     + Tools autosmelt mined items
 + Sculk
