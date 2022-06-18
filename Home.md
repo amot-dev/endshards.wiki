@@ -40,7 +40,7 @@ Endshards adds three new sets of gear to the game, and also heavily modifies Net
 ## Ingots
 + Ender Ingots
     + Crafted shapeless with 4 End Shards and 4 Popped Chorus Fruit
-+ Sculk Crystals
++ Sculk Gem
     + Crafted shapeless with 4 Soul Fragments and 4 Redstone
 + Nightmare Ingot
     + Crafted shapeless with 4 Nightmare Fuel and 4 Essence of Fear
