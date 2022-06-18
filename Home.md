@@ -42,14 +42,14 @@ Endshards adds three new sets of gear to the game, and also heavily modifies Net
     + Crafted shapeless with 4 End Shards and 4 Popped Chorus Fruit
 + Sculk Gem
     + Crafted shapeless with 4 Soul Fragments and 4 Redstone
-+ Nightmare Ingot
++ Nightmare Pearl
     + Crafted shapeless with 4 Nightmare Fuel and 4 Essence of Fear
 
 ## Infusion Cores
 + Infusion Core
     + Mediums that hold the power of great entities
     + Can be used to infuse ingots/crystals with power, giving them a glow
-    + Required to make gear from Ender Ingots, Netherite Ingots, and Sculk Crystals
+    + Required to make gear from Ender Ingots, Netherite Ingots, Sculk Gems, and Nightmare Pearls
     + Crafted with 4 Obsidian in the corners, 4 Diamonds on the sides, and Glass in the middle
 + Infusion Core (Essence of Dragon)
     + Crafted shapeless with Dragon's Breath
@@ -59,10 +59,10 @@ Endshards adds three new sets of gear to the game, and also heavily modifies Net
     + Craft shapeless with 8 (or fewer) Netherite Ingots to infuse them
 + Infusion Core (Essence of Warden)
     + Crafted shapeless with Warding Heart
-    + Craft shapeless with 8 (or fewer) Sculk Crystals to infuse them
+    + Craft shapeless with 8 (or fewer) Sculk Gems to infuse them
 + Infusion Core (Essence of Terror)
     + Crafted shapeless with Terror Eyes
-    + Craft shapeless with 8 (or fewer) Nightmare Ingots to infuse them
+    + Craft shapeless with 8 (or fewer) Nightmare Pearls to infuse them
 
 ## Ender/Netherite/Sculk Gear
 + Upgrade Diamond Gear with respective ingot/crystal (infused) in Smithing Table
