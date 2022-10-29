@@ -96,10 +96,11 @@ Below is a summary of everything added and planned.
 + Accessed by placing a Phantom Soul Fragment under your pillow, then sleeping
     + This can be done by right clicking the bed (yes, you can grief people's beds 😃)
 + You bring your inventory with you into the Nightmare Realm, but you can't bring back anything you didn't enter with
-    + Example: You enter with a Sculk Sword, a torch, a stick, and one coal.
-      You craft more torches in the Nightmare Realm, and place your sword in a chest.
-      Upon exiting, you will only have one torch.
-      Upon re-entering, your sword will still be in the chest, and the 4 torches will be on the ground.
+    + Example:
+        > You enter with a Sculk Sword, a torch, a stick, and one coal. You craft more torches in the Nightmare Realm,
+          and place your sword in a chest. Upon exiting, you will only have one torch. Upon re-entering, your sword
+          will still be in the chest, and the 4 torches will be on the ground in the spot you exited the Realm.
+          Upon exiting again, you will be able to bring your sword back, as it was not 'created' in the Nightmare Realm.
 + Upon dying, you "wake up" from the Nightmare Realm. Time has passed in the Overworld but it's still night
 + When it turns day in the Overworld, you "wake up" from the Nightmare Realm. It is morning in the Overworld.
     + It may be useful to bring a clock
