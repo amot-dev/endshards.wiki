@@ -11,7 +11,7 @@ The Nightmare Realm is a dimension accessed in two different ways, having differ
 * Placing a Phantom Soul Fragment under your pillow, then sleeping, is considered a natural entrance
   * This will return you to your last location in the Realm, or the beginning of the Realm, based on your exit
 * Reading a Forbidden Book is considered a natural entrance
-  * This will bring you to a specific location in the realm
+  * This will bring you to a specific location in the realm (your last location in the Realm is not changed by this)
 
 ### Forced Entrances
   * A forced entrance into the Realm will have unexpected effects
@@ -45,7 +45,7 @@ Similarly to entrances, different exits have different effects:
   * Your position in the Realm is maintained, and you will return there when you next enter
 * Manifesting a portal in an exit gate is considered a forced exit
   * This requires significant willpower (not an actual ingame stat)
-  * You will have enough willpower if you entered abnormally or have just defeated the Terror Guardian
+  * You will have enough willpower if you entered by force or have just defeated the Terror Guardian
   * With enough willpower, a portal will automatically form in the gate
 
 ### Panic Exits
