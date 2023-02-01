@@ -104,9 +104,7 @@ Todo
 + Combine Ender/Netherite/Sculk Gear with Nightmare Ingot (infused) in Nightmare Smithing Table
 + Abilities TBD. Will probably partially implement all other abilities
 
-# Other Additions
-
-## Nightmare Realm
+# Nightmare Realm (Future Content)
 + A new dimension full of new and exciting mobs, plus some stronger, scarier vanilla mobs
 + Accessed in a few ways, but primarily by placing a Phantom Soul Fragment under your pillow, then sleeping
   + This can be done by right clicking the bed (yes, you can grief people's beds 😃)
@@ -114,9 +112,12 @@ Todo
 + Upon nearly dying, you "wake up" from the Nightmare Realm. Time has passed in the Overworld but it's still night
 + When it turns day in the Overworld, you "wake up" from the Nightmare Realm. It is morning in the Overworld
   + It may be useful to bring a clock
-+ More info on the dedicated page: [The Nightmare Realm](https://github.com/amot-dev/endshards/wiki/The-Nightmare-Realm)
++ More info on the dedicated pages:
+  + [Entrances and Exits](https://github.com/amot-dev/endshards/wiki/Nightmare-Realm-(Entrances-and-Exits))
+  + [Layout](https://github.com/amot-dev/endshards/wiki/Nightmare-Realm-(Layout))
+  + [Gate of Terror](https://github.com/amot-dev/endshards/wiki/Nightmare-Realm-(Gate-of-Terror))
 
-### Terror Guardian
+## Terror Guardian
 + A new boss found in the Nightmare Realm
 + Killing him will allow you to return from the Nightmare Realm with items, 
 + Drops 2 Terror Eyes
@@ -124,3 +125,7 @@ Todo
   + Can be slotted into a Demonic Obelisk to allow forced entry into the Nightmare Realm
     + This includes being there in the day
     + You can now bring items from the Nightmare Realm to the Overworld
+
+# Other Additions
++ Ability to easily switch armor pieces with right-click
++ Gamerule to remove flicker for Night Vision (true by default)
