@@ -95,6 +95,8 @@ Todo
 + Sword will turn simple mobs into "Thralls" which fight for you
   + Limit of 3 thralls at once, and 10 second cooldown between making thralls
   + Will only affect "simple-minded" mobs such as undead and spiders
+  + Thralls are not persistent and can despawn (but they will follow you)
+  + Thralls will remain yours between world loads (unless they despawn due to being on a server)
 + Sword also allows collection of Soul Fragments and Phantom Soul Fragments
 + Tools have a chance to drop 1XP when breaking non-ore blocks
   + Not enough to sustain a tool with Mending, but good help
